@@ -19,11 +19,11 @@ public class Game implements Serializable {
     @DefaultValue(value = "Gamer 2")
     public String gamerName;
 
-    @PrintNullValueAs("не указан")
+    @PrintNullValueAs("не указано значение")
     private String gameMode;
 
     @PrintByGetter  // значение будет получено через геттер
-    private String secretKey;
+    private String specialField;
 
     public Game() {
     }
@@ -83,12 +83,12 @@ public class Game implements Serializable {
         this.gameMode = gameMode;
     }
 
-    public String getSecretKey() {
-        return "****" + secretKey + "****";
+    public String getSpecialField() {
+        return "через геттер " + specialField;
     }
 
-    public void setSecretKey(String secretKey) {
-        this.secretKey = secretKey;
+    public void setSpecialField(String secretKey) {
+        this.specialField = secretKey;
     }
 
     private Double getRadiusVector() {

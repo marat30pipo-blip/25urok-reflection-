@@ -7,7 +7,7 @@ public class Main {
         Game game = new Game(10.5, 20.3, 5, 100);
         game.setGamerName("Player1");
         game.setGameMode(null);  // будет выведено как "не указан"
-        game.setSecretKey("abc123");  // будет выведено через геттер
+        game.setSpecialField("abc123");  // будет выведено через геттер
 
         JsonMapper jsonMapper = new JsonMapper();
         String json = jsonMapper.writeObject(game);
